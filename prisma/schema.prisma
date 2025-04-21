@@ -16,15 +16,15 @@ datasource db {
 model Restaurant {
   id             String         @id @default(uuid())
   name           String
-  Slug           String
+  slug           String         @unique
   description    String
   avatarImageUrl String
   coverImageUrl  String
   menuCategories MenuCategory[]
   products       Product[]
-  oders          Order[]
-  createdAt      DateTime
-  updatedAt      DateTime
+  orders         Order[]
+  createdAt      DateTime       @default(now())
+  updatedAt      DateTime       @updatedAt
 }
 
 model MenuCategory {
@@ -33,7 +33,7 @@ model MenuCategory {
   restaurant   Restaurant @relation(fields: [restaurantId], references: [id], onDelete: Cascade)
   restaurantId String
   products     Product[]
-  CreatedAt    DateTime   @default(now())
+  createdAt    DateTime   @default(now())
   updatedAt    DateTime   @updatedAt
 }
 
@@ -43,7 +43,7 @@ model Product {
   description    String
   price          Float
   imageUrl       String
-  ingredients     String[]
+  ingredients    String[]
   orderProducts  OrderProduct[]
   restaurant     Restaurant     @relation(fields: [restaurantId], references: [id], onDelete: Cascade)
   restaurantId   String
@@ -57,10 +57,12 @@ model Order {
   id                Int               @id @default(autoincrement())
   total             Float
   status            OrderStatus
-  consunptionMethod ConsunptionMethod
+  consumptionMethod ConsumptionMethod
   restaurant        Restaurant        @relation(fields: [restaurantId], references: [id], onDelete: Cascade)
   restaurantId      String
   orderProducts     OrderProduct[]
+  customerName      String
+  customerCpf       String
   createdAt         DateTime          @default(now())
   updatedAt         DateTime          @updatedAt
 }
@@ -80,10 +82,12 @@ model OrderProduct {
 enum OrderStatus {
   PENDING
   IN_PREPARATION
+  PAYMENT_CONFIRMED
+  PAYMENT_FAILED
   FINISHED
 }
 
-enum ConsunptionMethod {
+enum ConsumptionMethod {
   TAKEAWAY
   DINE_IN
 }
