@@ -1,0 +1,291 @@
+[
+  {
+    "id": "combos",
+    "nome": "Combos",
+    "produtos": [
+      {
+        "id": "combo-classico",
+        "nome": "Combo Clássico",
+        "preco": 3990,
+        "descricao": "Hambúrguer de 150 g com queijo, cebola roxa e tomate, acompanhado de batata palito e refrigerante.",
+        "ingredientes": [
+          "Queijo prato",
+          "Alface",
+          "Tomate",
+          "Cebola roxa",
+          "Maionese da casa"
+        ]
+      },
+      {
+        "id": "combo-frango",
+        "nome": "Combo Frango Crocante",
+        "preco": 3790,
+        "descricao": "Sobrecoxa empanada na hora, alface americana e molho de ervas. Vem com fritas e refrigerante.",
+        "ingredientes": [
+          "Alface americana",
+          "Molho de ervas",
+          "Queijo prato"
+        ]
+      },
+      {
+        "id": "combo-cheddar",
+        "nome": "Combo Duplo Cheddar",
+        "preco": 4390,
+        "descricao": "Duas carnes, cheddar derretido e molho da casa, com uma porção caprichada de fritas e refrigerante.",
+        "ingredientes": [
+          "Cheddar",
+          "Alface",
+          "Tomate",
+          "Molho da casa"
+        ]
+      },
+      {
+        "id": "combo-trio",
+        "nome": "Trio para Dividir",
+        "preco": 7990,
+        "descricao": "Três hambúrgueres médios sobre uma cama de fritas, com ketchup e maionese à parte. Serve três pessoas.",
+        "ingredientes": [
+          "Queijo",
+          "Cebola",
+          "Alface",
+          "Tomate"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "lanches",
+    "nome": "Lanches",
+    "produtos": [
+      {
+        "id": "classico",
+        "nome": "FSW Clássico",
+        "preco": 2690,
+        "descricao": "O primeiro da casa: carne de 150 g, cheddar, picles, cebola e molho especial no pão brioche.",
+        "ingredientes": [
+          "Cheddar",
+          "Picles",
+          "Cebola",
+          "Alface",
+          "Tomate",
+          "Molho especial"
+        ]
+      },
+      {
+        "id": "salada",
+        "nome": "X-Salada",
+        "preco": 2490,
+        "descricao": "Pão com gergelim, carne grelhada, queijo, tomate e bastante alface crespa.",
+        "ingredientes": [
+          "Queijo prato",
+          "Alface crespa",
+          "Tomate",
+          "Maionese"
+        ]
+      },
+      {
+        "id": "duplo-cheddar",
+        "nome": "Duplo Cheddar",
+        "preco": 3190,
+        "descricao": "Duas carnes de 120 g, cheddar em dobro, bacon e tomate no pão com gergelim preto.",
+        "ingredientes": [
+          "Cheddar",
+          "Bacon",
+          "Tomate",
+          "Alface",
+          "Molho da casa"
+        ]
+      },
+      {
+        "id": "triplo-bacon",
+        "nome": "Triplo Bacon",
+        "preco": 3890,
+        "descricao": "Três carnes, cheddar, bacon crocante e geleia de pimenta. Para quem chegou com fome.",
+        "ingredientes": [
+          "Cheddar",
+          "Bacon",
+          "Geleia de pimenta",
+          "Cebola roxa"
+        ]
+      },
+      {
+        "id": "mostarda",
+        "nome": "Bacon e Mostarda",
+        "preco": 2990,
+        "descricao": "Carne de 150 g, bacon defumado e molho cremoso de mostarda e mel escorrendo pelo pão.",
+        "ingredientes": [
+          "Bacon",
+          "Molho de mostarda e mel",
+          "Queijo prato"
+        ]
+      },
+      {
+        "id": "frango-molho",
+        "nome": "Frango Desfiado",
+        "preco": 2590,
+        "descricao": "Frango cozido lentamente, desfiado e misturado ao molho rosé, com cebolinha fresca.",
+        "ingredientes": [
+          "Molho rosé",
+          "Cebolinha",
+          "Repolho"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "porcoes",
+    "nome": "Porções",
+    "produtos": [
+      {
+        "id": "fritas",
+        "nome": "Fritas Grandes",
+        "preco": 1690,
+        "descricao": "Batata palito sequinha e crocante, com sal na medida.",
+        "ingredientes": []
+      },
+      {
+        "id": "rusticas",
+        "nome": "Batata Rústica",
+        "preco": 1890,
+        "descricao": "Cortada à mão, com casca, assada e finalizada na fritadeira.",
+        "ingredientes": []
+      },
+      {
+        "id": "parmesao",
+        "nome": "Fritas com Parmesão",
+        "preco": 2190,
+        "descricao": "Fritas com parmesão ralado na hora e salsinha.",
+        "ingredientes": [
+          "Parmesão",
+          "Salsinha"
+        ]
+      },
+      {
+        "id": "onion",
+        "nome": "Anéis de Cebola",
+        "preco": 1990,
+        "descricao": "Cebola empanada em massa leve, bem dourada.",
+        "ingredientes": []
+      },
+      {
+        "id": "tiras",
+        "nome": "Tiras de Frango",
+        "preco": 2490,
+        "descricao": "Oito tiras de peito de frango empanadas, com maionese de alho.",
+        "ingredientes": [
+          "Maionese de alho"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bebidas",
+    "nome": "Bebidas",
+    "produtos": [
+      {
+        "id": "cola",
+        "nome": "Refrigerante de Cola",
+        "preco": 790,
+        "descricao": "Copo de 400 ml com gelo e limão.",
+        "ingredientes": [
+          "Gelo",
+          "Limão"
+        ]
+      },
+      {
+        "id": "limonada",
+        "nome": "Limonada com Hortelã",
+        "preco": 1190,
+        "descricao": "Limão-siciliano espremido na hora com folhas de hortelã.",
+        "ingredientes": [
+          "Gelo",
+          "Hortelã",
+          "Açúcar"
+        ]
+      },
+      {
+        "id": "laranja",
+        "nome": "Suco de Laranja",
+        "preco": 1190,
+        "descricao": "Laranja-pera, 400 ml, sem água e sem açúcar.",
+        "ingredientes": [
+          "Gelo"
+        ]
+      },
+      {
+        "id": "cha",
+        "nome": "Chá Gelado",
+        "preco": 990,
+        "descricao": "Chá-preto da casa com limão, servido bem gelado.",
+        "ingredientes": [
+          "Gelo",
+          "Limão",
+          "Açúcar"
+        ]
+      },
+      {
+        "id": "agua",
+        "nome": "Água Mineral",
+        "preco": 490,
+        "descricao": "Garrafa de 500 ml, sem gás.",
+        "ingredientes": []
+      }
+    ]
+  },
+  {
+    "id": "sobremesas",
+    "nome": "Sobremesas",
+    "produtos": [
+      {
+        "id": "shake-chocolate",
+        "nome": "Milk-shake de Chocolate",
+        "preco": 1890,
+        "descricao": "Sorvete de chocolate, calda e biscoito triturado por cima.",
+        "ingredientes": [
+          "Calda de chocolate",
+          "Biscoito"
+        ]
+      },
+      {
+        "id": "shake-morango",
+        "nome": "Milk-shake de Morango",
+        "preco": 1890,
+        "descricao": "Sorvete de creme batido com morangos frescos.",
+        "ingredientes": []
+      },
+      {
+        "id": "sundae",
+        "nome": "Sundae de Cookies",
+        "preco": 1690,
+        "descricao": "Camadas de creme, calda quente e biscoito de chocolate.",
+        "ingredientes": [
+          "Calda quente",
+          "Biscoito"
+        ]
+      },
+      {
+        "id": "casquinha",
+        "nome": "Casquinha",
+        "preco": 690,
+        "descricao": "Sorvete de morango na casquinha crocante.",
+        "ingredientes": []
+      },
+      {
+        "id": "sorvete",
+        "nome": "Taça de Doce de Leite",
+        "preco": 1290,
+        "descricao": "Três bolas de sorvete de doce de leite.",
+        "ingredientes": []
+      },
+      {
+        "id": "brownie",
+        "nome": "Brownie",
+        "preco": 1290,
+        "descricao": "Brownie de chocolate meio amargo com calda.",
+        "ingredientes": [
+          "Calda de chocolate"
+        ]
+      }
+    ]
+  }
+]
