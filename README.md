@@ -1,8 +1,12 @@
 # FSW Donalds
 
+[![Telas do FSW Donalds](https://raw.githubusercontent.com/gleiberfelipe/gleiberfelipe/main/img/fsw-donalds.jpg)](https://gleiberfelipe.github.io/portfolio/#/site/fsw-donalds)
+
 Autoatendimento de lanchonete: o cliente escolhe se come no local ou leva, tira ingredientes, monta a sacola, paga e acompanha o pedido pela senha.
 
 Parte do projeto da Full Stack Week, do Full Stack Club. A loja se chama FSW Burger e usa fotos próprias, porque o site é público.
+
+**[Abrir a demonstração](https://gleiberfelipe.github.io/portfolio/#/site/fsw-donalds)**, que roda no navegador com pagamento simulado. Este repositório é a versão com servidor, banco e pagamentos.
 
 **Tecnologias:** Next.js, React, TypeScript, PostgreSQL, Stripe Checkout e Mercado Pago Checkout Pro.
 
